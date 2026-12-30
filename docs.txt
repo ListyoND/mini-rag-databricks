@@ -1,0 +1,13 @@
+AI Agent adalah sistem berbasis LLM yang tidak hanya menjawab teks sekali jalan, tetapi memiliki siklus kerja Reason, Act, dan Observe. Agen memecah tujuan kompleks menjadi sub-tugas, memanggil alat eksternal, lalu menyesuaikan strategi berdasarkan umpan balik hasil eksekusi.
+
+Agentic Toolkit adalah kumpulan kemampuan yang menghubungkan model AI ke dunia luar, seperti browser, code executor, API, dan dataset internal. Alat ini mengubah sistem dari jawaban umum menjadi spesialis yang mengikuti batasan serta kebutuhan organisasi.
+
+Model Context Protocol (MCP) adalah standar terbuka untuk menghubungkan model AI ke berbagai sumber data dan sistem eksternal tanpa harus menulis konektor khusus satu per satu. Pendekatan ini menggantikan integrasi terfragmentasi dan menyediakan konteks real-time yang lebih terarah.
+
+AI Agent System umumnya menggabungkan LLM sebagai inti logika dengan Tools, Planning, dan Memory. Memory terbagi menjadi konteks jangka pendek (sesi aktif) dan memori jangka panjang seperti episodic, semantic, serta procedural.
+
+Pendekatan Non-Agentic cocok untuk alur linear, terprediksi, hemat biaya, dan mudah diaudit, seperti ringkasan atau template tetap. Sebaliknya, pendekatan Agentic baru tepat ketika tugas membutuhkan iterasi, interaksi alat, dan adaptasi strategi.
+
+Dalam konteks Machine Learning, model klasik atau tabular tetap lebih ideal untuk prediksi angka, klasifikasi terstruktur, dan metrik jelas. GenAI atau RAG lebih relevan untuk data tidak terstruktur yang membutuhkan grounding ke dokumen internal.
+
+Governance dan trust memastikan sistem GenAI aman di produksi melalui kontrol akses data, pencegahan kebocoran informasi, guardrail, serta jejak audit. Evaluasi kualitas, latensi, dan biaya token juga wajib dicek sebelum diandalkan.
