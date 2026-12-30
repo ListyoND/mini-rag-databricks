@@ -31,6 +31,8 @@ Awalnya, pengujian menggunakan model dominan bahasa Inggris (`all-MiniLM-L6-v2`)
 ## 🚀 Cara Menjalankan di Lokal
 
 ```bash
+```
+
 # 1. Buat & aktifkan virtual environment
 python -m venv venv
 venv\Scripts\activate  # Windows
