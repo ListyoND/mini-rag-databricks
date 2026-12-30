@@ -40,3 +40,5 @@ pip install sentence-transformers scikit-learn
 
 # 3. Jalankan skrip
 python rag.py
+
+- [Databricks Academy Accreditation – Generative AI Fundamentals](https://www.databricks.com/learn/training/generative-ai-fundamentals-accreditation)
